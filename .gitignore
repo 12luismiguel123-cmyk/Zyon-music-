@@ -1,0 +1,36 @@
+# Local machine and IDE
+local.properties
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Build outputs and caches
+.gradle/
+.kotlin/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+captures/
+*.hprof
+
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Dependencies / generated web output
+node_modules/
+dist/
+.output/
+
+# Android release artifacts
+*.apk
+*.aab
